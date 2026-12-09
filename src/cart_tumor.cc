@@ -51,7 +51,6 @@ namespace bdm {
 
 namespace {
 
-
 std::unique_ptr<Simulation> CreateSimulation(
     int argc, const char** argv, const std::function<void(Param*)>& set_param) {
   if (argv == nullptr) {
@@ -86,6 +85,7 @@ int RunSimulation(const SimParam& input_params, SimulationResult* result,
     param->statistics = sparam_ref->output_performance_statistics;
     // Disable the visualization export of bdm.toml and the command line
     // without editing the file (e.g. for calibration runs)
+    param->scheduling_batch_size = 64;
     param->export_visualization =
         param->export_visualization && allow_visualization;
   };
