@@ -46,7 +46,7 @@ jobs:
       # own ROOT, and this action exports the thisbdm.sh environment so
       # find_package(BioDynaMo) below resolves with no further plumbing.
       - name: Set up BioDynaMo
-        uses: compiler-research/ci-workflows/actions/setup-biodynamo@main
+        uses: Harishankar14/ci-workflows/actions/setup-biodynamo@bdm-incremental-overlay
         with:
           version:       ${{ matrix.recipe-version }}
           os:            ${{ matrix.os }}

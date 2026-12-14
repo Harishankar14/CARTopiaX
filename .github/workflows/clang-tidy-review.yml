@@ -27,7 +27,7 @@ jobs:
       # inline; ci.yml now pulls a published artifact instead, so nothing writes
       # that cache and the restore failed on every run.
       - name: Set up BioDynaMo
-        uses: compiler-research/ci-workflows/actions/setup-biodynamo@main
+        uses: Harishankar14/ci-workflows/actions/setup-biodynamo@bdm-incremental-overlay
         with:
           version:       v1.05-cr-20260812-01
           os:            ubuntu-24.04
